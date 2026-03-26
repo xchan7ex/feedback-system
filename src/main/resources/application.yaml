@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: feedback-system
+
+  mongodb:
+    uri: mongodb+srv://chanithuwk_db_user:6hkw0008Ix9q8xX0@cluster1.ygfp6bc.mongodb.net/feedback-db?appName=Cluster1
